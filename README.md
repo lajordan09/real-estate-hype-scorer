@@ -24,7 +24,7 @@ Property listings often use marketing language to soften drawbacks (for example,
    ```python
    %pip install pandas vaderSentiment
 
-- Run the remaining cells to score the sample listings or test your own in the interactive cell.
+3. Run the remaining cells to score the sample listings or test your own in the interactive cell.
 
 ### Option 2: Local (Windows / Mac / Linux)
 ```
