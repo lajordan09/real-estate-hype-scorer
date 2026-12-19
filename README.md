@@ -23,3 +23,17 @@ Property listings often use marketing language to soften drawbacks (for example,
 2. Run the first cell to install the packages:
    ```python
    %pip install pandas vaderSentiment
+
+- Run the remaining cells to score the sample listings or test your own in the interactive cell.
+
+### Option 2: Local (Windows / Mac / Linux)
+```
+Bash
+
+pip install pandas vaderSentiment
+jupyter notebook property_sentiment_analysis.ipynb
+```
+## Interactive Tester Demo
+![Interactive Listing Tester Demo](interactive_tester_demo.png)
+
+
