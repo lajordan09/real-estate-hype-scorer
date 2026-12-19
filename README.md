@@ -33,6 +33,7 @@ Bash
 pip install pandas vaderSentiment
 jupyter notebook property_sentiment_analysis.ipynb
 ```
-
+## Interactive Tester Demo
+![Interactive Listing Tester Demo](interactive_tester_demo.png)
 
 
