@@ -13,7 +13,7 @@ Property listings often use marketing language to soften drawbacks (for example,
 
 ## Features
 - **Sentiment Polarity Scoring:** Uses `vaderSentiment` to score the emotional tone of each listing from `-1.0` (negative) to `+1.0` (positive).
-- **Euphemism & Red-Flag Dictionary:** Scans descriptions for common real estate buzzwords (e.g., *cozy*, *charming*, *TLC*, *potential*, *won't last*) and translates their typical meaning.
+- **Euphemism & Red-Flag Dictionary:** Scans descriptions for common real estate buzzwords (i.e. *cozy*, *charming*, *TLC*, *potential*, *won't last*) and translates their typical meaning.
 - **0–100 Hype Score:** Combines flagged buzzwords, exclamation mark counts, and extreme positive sentiment into a single score.
 - **Interactive Tester:** Lets you paste any Zillow or MLS listing description to get an instant score and plain-English verdict.
 
